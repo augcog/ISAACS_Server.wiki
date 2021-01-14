@@ -1,20 +1,22 @@
-Welcome to the isaacs_server wiki!
+# Welcome to the isaacs_server wiki!
 
 The ISAACS platform can be broken down into three main components:
-1. The Central Server (isaacs_server)
-2. The VR Interface (ImmersiveInterface2)
-3. The Client Layer (isaacs_[model])
+1. `The Central Server `(isaacs_server)
+2. _The VR Interface_ (ImmersiveInterface2)
+3. _The Client Layer _(isaacs_[model])
 
-This repository consists of the central server.
+This repository consists of **the central server**.
 
 
 
 Find more here
 https://docs.google.com/document/d/1g3dKYSgtFYrp6Fd4SA6JV8K353C8m3OqXH_cyjhj9-0/edit
-[VR Overview]
+
+## [VR Overview]
 A connection with the server is established ServerConnection.cs
 ServerConnection is going to query for the list of all drones available.
 Users can select which topics to subscribe to?
+
 TODO: How to stream drone state data without creating a queue bottleneck
 Ideas: 
 Dynamic subscriber classes with unique topics
@@ -25,14 +27,14 @@ This command is sent to the ServerConnection with the drone id
 The ServerConnection sends this command to the server.
 Route callback to the drone and perform any action required
 
-[VR User Commands]
+## [VR User Commands]
 The user selects drones by cycling through them.
 The user issues a command from a common menu.
 When a command is issued:
 Query the id of the currently selected drone
 Make the corresponding call in ServerConnection.cs (defined below)
 
-Server Operator
+# Server Operator
 This is the class that acts as the brains of the operation. It fields most of the service calls made to the server. While it mostly interacts with commands from the VR interface along with housekeeping from the drone client
 Server Drone Base Class + Client
 
