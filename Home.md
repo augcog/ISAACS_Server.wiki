@@ -3,7 +3,7 @@
 The ISAACS platform can be broken down into three main components:
 1. `The Central Server `(isaacs_server)
 2. _The VR Interface_ (ImmersiveInterface2)
-3. _The Client Layer _(isaacs_[model])
+3. _The Client Layer_ (isaacs_[model])
 
 This repository consists of **the central server**.
 
