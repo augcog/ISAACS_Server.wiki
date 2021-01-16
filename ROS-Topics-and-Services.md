@@ -1,3 +1,4 @@
+TODO: Change request response columns into ros service type.
 |topic| description| request| response|
 |------|-----------|--------|--------------------------------------------|
 |`isaacs_server/all_drones_available`| Provides all drones available|N/A|success: True,<br /> message: "Successfully sent all available drones to VR",<br /> drones_available: {"id": id, "name": name, "type": type, "topics": topics, "services": services}|
