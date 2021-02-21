@@ -1,15 +1,20 @@
 # Welcome to the isaacs_server wiki!
 
 The ISAACS platform can be broken down into three main components:
-1. `The Central Server `(isaacs_server)
+1. `The Central Server` (isaacs_server)
 2. _The VR Interface_ (ImmersiveInterface2)
 3. _The Client Layer_ (isaacs_[model])
 
 This repository consists of **the central server**.
 
+![3 Part Diagram](https://docs.google.com/drawings/d/e/2PACX-1vSxfrhzFE06-2urKU3ARmVk28YCAbW94CpNfGgaABFXZ14lz6r1IxDho_QpMuWx1InTyYV2MIuRE6Hn/pub?w=947&h=610)
 
+We are the Isaacs Server seen on the diagram. Our purpose is to act as a translation layer between the VR interface and our drones. 
+- To do so, we follow the ISAACS API for communication with the VR interface. This API will pass flight commands and request information about various drones and sensors. 
+- On the Server <-> Drone side, we will subscribe to all of the drone's topics and will consolidate data from the various drones into one global understanding of the environment around us. In addition, the Server also redirects commands from the VR interface into service calls for the drone's native API (DJI or Mavros). 
+- Finally, the Server also houses algorithms that can manipulate data and commands as they pass through. Some algorithms include Iterative Closest Point (ICP) sensor fusion from all of our different drones and Safe-Set calculation for obstacle avoidance.
 
-Find more here
+Old documentation can be found here:
 https://docs.google.com/document/d/1g3dKYSgtFYrp6Fd4SA6JV8K353C8m3OqXH_cyjhj9-0/edit
 
 ## [VR Overview]
