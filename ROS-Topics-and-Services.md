@@ -2,7 +2,7 @@ TODO: Change (or add) request response columns into ros service type.
 |topic (/ srv type)| description| request| response|
 |------|-----------|--------|--------------------------------------------|
 |`isaacs_server/all_drones_available`| Provides all drones available|N/A|success: True,<br /> message: "Successfully sent all available drones to VR",<br /> drones_available: {"id": id, "name": name, "type": type, "topics": topics, "services": services}|
-|`isaacs_server/upload_mission`|Uploads waypoints to the specified drone|drone_id| "id", "success", "message"|
+|`isaacs_server/upload_mission`|Uploads waypoints to the specified drone|drone_id, waypoints| "id", "success", "message"|
 |`isaacs_server/set_speed`|Calls the set speed service|drone_id, "data": speed| "id", "success", "message"|
 |`isaacs_server/control_drone`| Commands the drone to do something|"id": drone id, "control_task": "start_mission" or "pause_mission" or "resume_mission" or "land_drone" or "fly_home"| "id", "success", "message"|
 |`isaacs_server/query_topics`|Gets available topics at the specified id |id: 0 generic, non 0 specific device|all_topics:[{"name", "type"}, ...], |
